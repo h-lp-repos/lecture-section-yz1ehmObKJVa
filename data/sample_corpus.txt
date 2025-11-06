@@ -1,0 +1,5 @@
+First document text
+Second document text
+Another example document
+More sample text for embeddings
+Last example sentence

@@ -1,0 +1,7 @@
+jupyter
+sentence-transformers
+openai
+pandas
+scikit-learn
+scipy
+faiss-cpu

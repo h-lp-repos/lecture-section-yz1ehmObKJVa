@@ -1,0 +1,23 @@
+# Byte-compiled / cached
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.env
+.venv
+env/
+venv/
+
+# Outputs
+outputs/
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/*.pkl
+
+# OS
+.DS_Store

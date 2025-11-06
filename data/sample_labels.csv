@@ -1,0 +1,6 @@
+text1,text2,label
+First document text,Second document text,0.8
+First document text,Another example document,0.5
+Second document text,Last example sentence,0.3
+Another example document,More sample text for embeddings,0.6
+More sample text for embeddings,Last example sentence,0.4
